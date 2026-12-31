@@ -13,4 +13,4 @@ Studio Informatica per la Comunicazione Digitale all'Università degli Studi di 
 
 ### Fuori dal codice
 
-Fotografo automobili, di solito in movimento, con una Nikon D3200.
+Fotografo automobili
