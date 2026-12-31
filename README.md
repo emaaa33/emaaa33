@@ -1,16 +1,16 @@
-## Hi there 👋
+# Ciao, sono Emanuele
 
-<!--
-**emaaa33/emaaa33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Studio Informatica per la Comunicazione Digitale all'Università degli Studi di Milano. Mi interessa soprattutto lo sviluppo web, senza perdere di vista quello che c'è sotto: reti, sistemi operativi, algoritmi.
 
-Here are some ideas to get you started:
+### Progetti
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[SN4M](https://github.com/emaaa33/sn4m)**: un social network per la musica. Si cercano canzoni su Deezer, si creano playlist e si condividono nelle comunità. JavaScript senza framework, Bootstrap, nessun server.
+
+### Con cosa lavoro
+
+- **Web:** HTML, CSS, JavaScript, Bootstrap
+- **Linguaggi:** Java, Go, C
+
+### Fuori dal codice
+
+Fotografo automobili, di solito in movimento, con una Nikon D3200.
