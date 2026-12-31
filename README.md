@@ -8,8 +8,8 @@ Studio Informatica per la Comunicazione Digitale all'Università degli Studi di 
 
 ### Con cosa lavoro
 
-- **Web:** HTML, CSS, JavaScript, Bootstrap
-- **Linguaggi:** Java, Go, C
+- **Linguaggi:** HTML, CSS, JavaScript, Java, Go, C
+- **Framework:** Bootstrap
 
 ### Fuori dal codice
 
